@@ -1,4 +1,4 @@
-﻿# Portfólio Pessoal de QA em Acessibilidade
+﻿# <span style="font-size:1.25em;font-weight:bold">Portfólio Pessoal de QA em Acessibilidade</span>
 
 ![Banner do projeto](assets/banner-acessibilidade-qa.png)
 
@@ -7,43 +7,67 @@ Reúno estudos, apresentações, evidências em vídeo e uma suíte de testes E2
 
 ---
 
-## Sumário
+## <span style="font-size:1.15em;font-weight:bold">Sumário</span>
 
 1. [Visão geral](#visão-geral)
 2. [Quem sou eu](#quem-sou-eu)
-3. [Estrutura do repositório](#estrutura-do-repositório)
-4. [Tecnologias e plugins](#tecnologias-e-plugins)
-5. [Pré-requisitos](#pré-requisitos)
-6. [Setup e execução](#setup-e-execução)
-7. [Fluxos validados nos testes](#fluxos-validados-nos-testes)
-8. [Artefatos gerados](#artefatos-gerados)
-9. [Boas práticas e próximos passos](#boas-práticas-e-próximos-passos)
-10. [Créditos e contato](#créditos-e-contato)
+3. [Projetos dentro do portfólio](#projetos-dentro-do-portfólio)
+4. [Estrutura do repositório](#estrutura-do-repositório)
+5. [Tecnologias e plugins](#tecnologias-e-plugins)
+6. [Pré-requisitos](#pré-requisitos)
+7. [Setup e execução](#setup-e-execução)
+8. [Fluxos validados nos testes](#fluxos-validados-nos-testes)
+9. [Artefatos gerados](#artefatos-gerados)
+10. [Boas práticas e próximos passos](#boas-práticas-e-próximos-passos)
+11. [Créditos e contato](#créditos-e-contato)
 
 ---
 
-## Visão geral
+## <span style="font-size:1.15em;font-weight:bold">Visão geral</span>
 
 - **Objetivo**: apresentar, em formato de portfólio pessoal, um processo completo de QA voltado para acessibilidade — do estudo teórico à automação e coleta de evidências.
+- **Formato**: dois projetos integrados — um estudo manual com recomendações WCAG e uma suíte automatizada com Cypress.
 - **Aplicação-alvo**: tela de login de um banco fictício que roda localmente em `http://localhost:4000`.
 - **Escopo de testes**: fluxo de login, verificações WCAG 2.1 nível A/AA, responsividade em múltiplas resoluções, navegação por teclado, contraste, tempo de resposta e comparação visual.
 
 ---
 
-## Quem sou eu
+## <span style="font-size:1.15em;font-weight:bold">Quem sou eu</span>
 
 Olá! Sou QA especializado em acessibilidade digital, apaixonado por construir experiências inclusivas ponta a ponta.
 
-- Experiência prática com Cypress, axe-core, Lighthouse e métricas de qualidade sob a ótica WCAG 2.1.
-- Gravo e produzo materiais de apoio (apresentações, vídeos e GIFs como o exibido abaixo) para evangelizar acessibilidade.
-- Atuo junto a times multifuncionais, conectando requisitos funcionais, usabilidade, performance e inclusão.
+- **Experiência prática** com Cypress, axe-core, Lighthouse e métricas de qualidade sob a ótica WCAG 2.1.
+- **Produção de materiais**: apresentações, vídeos e GIFs (como o exibido abaixo) para evangelizar acessibilidade.
+- **Atuação multifuncional** conectando requisitos funcionais, usabilidade, performance e inclusão.
 
 ![Execução curta dos testes](assets/execucao-curta.gif.gif)
 <sub>GIF gravado por mim durante uma demo rápida da suíte.</sub>
 
 ---
 
-## Estrutura do repositório
+## <span style="font-size:1.15em;font-weight:bold">Projetos dentro do portfólio</span>
+
+Este portfólio reúne dois trabalhos complementares:
+
+1. <span style="font-size:1.05em;font-weight:bold">Estudo e documentação manual de acessibilidade</span>  
+   - Relatório em PDF (`documentacao/estudo-acessibilidade-manual.pdf`) cobrindo checklist WCAG 2.1, heurísticas Nielsen e recomendações de ajustes.  
+   - Inclui priorização de problemas, evidências visuais e plano de ação para squads.
+
+2. <span style="font-size:1.05em;font-weight:bold">Automação de acessibilidade com Cypress</span>  
+   - Projeto `banco-web-tests/` focado no fluxo de login do Internet Banking.  
+   - Engloba testes E2E, scripts de auditoria (axe-core, Lighthouse), screenshots de responsividade e vídeos das execuções.
+
+Os dois materiais foram pensados para mostrar uma abordagem completa: primeiro o diagnóstico manual detalhado e, em seguida, a cobertura automática contínua.
+
+- **Resumo do estudo manual ([PDF](documentacao/estudo-acessibilidade-manual.pdf))**  
+  Checklist WCAG 2.1 nível A/AA aplicado página a página, com evidências (print + descrição), classificação por severidade e recomendações rápidas para design, backend e conteúdo.
+
+- **Resumo da apresentação ([PDF](documentacao/apresentacao-acessibilidade-cypress.pdf.pdf))**  
+  Slides usados em workshops internos para mostrar o fluxo automatizado: arquitetura do projeto Cypress, métricas coletadas (axe-core, Lighthouse), screenshots e vídeos de execução, além de um roadmap de evolução.
+
+---
+
+## <span style="font-size:1.15em;font-weight:bold">Estrutura do repositório</span>
 
 ```text
 .
@@ -62,7 +86,7 @@ Olá! Sou QA especializado em acessibilidade digital, apaixonado por construir e
 
 ---
 
-## Tecnologias e plugins
+## <span style="font-size:1.15em;font-weight:bold">Tecnologias e plugins</span>
 
 - **Node.js 18+** — ambiente de execução.
 - **Cypress 14** — automação E2E moderna.
@@ -74,7 +98,7 @@ Olá! Sou QA especializado em acessibilidade digital, apaixonado por construir e
 
 ---
 
-## Pré-requisitos
+## <span style="font-size:1.15em;font-weight:bold">Pré-requisitos</span>
 
 1. **Node.js** versão 18 ou superior e **npm** configurados.
 2. **Aplicação alvo** disponível em `http://localhost:4000` (ajuste `baseUrl` no `cypress.config.js` se necessário).
@@ -82,7 +106,7 @@ Olá! Sou QA especializado em acessibilidade digital, apaixonado por construir e
 
 ---
 
-## Setup e execução
+## <span style="font-size:1.15em;font-weight:bold">Setup e execução</span>
 
 ```bash
 # 1. Clonar este repositório
@@ -102,14 +126,14 @@ npx cypress open
 npx cypress run
 ```
 
-### Validação local
+### <span style="font-size:1.1em;font-weight:bold">Validação local</span>
 
 1. `cd banco-web-tests && npm install`  
 2. ``npx cypress run`` (ou `npx cypress open` para GUI)  
 
 > Observação: execute os comandos acima no seu ambiente para instalar dependências e validar a suíte completa. Mantive o repositório enxuto (sem `node_modules`), então a instalação precisa ser feita localmente.
 
-### Executando cenários específicos
+### <span style="font-size:1.1em;font-weight:bold">Executando cenários específicos</span>
 
 - Apenas o fluxo principal de login:  
   `npx cypress run --spec "cypress/e2e/login_master.cy.js"`
@@ -128,7 +152,7 @@ Para trocar o ambiente alvo, ajuste `baseUrl` em `banco-web-tests/cypress.config
 
 ---
 
-## Fluxos validados nos testes
+## <span style="font-size:1.15em;font-weight:bold">Fluxos validados nos testes</span>
 
 - **Acessibilidade WCAG 2.1 (A/AA)**  
   Utiliza `cy.injectAxe()` e `cy.checkA11y()` para mapear violações entre os impactos *minor* e *critical*, salvando relatórios JSON/HTML em `cypress/reports`.
@@ -153,7 +177,7 @@ Para trocar o ambiente alvo, ajuste `baseUrl` em `banco-web-tests/cypress.config
 
 ---
 
-## Artefatos gerados
+## <span style="font-size:1.15em;font-weight:bold">Artefatos gerados</span>
 
 | Pasta                  | Descrição                                                                                     |
 | ---------------------- | --------------------------------------------------------------------------------------------- |
@@ -167,7 +191,7 @@ Para abrir rapidamente um relatório HTML salvo, use `npx open-cli cypress/repor
 
 ---
 
-## Boas práticas e próximos passos
+## <span style="font-size:1.15em;font-weight:bold">Boas práticas e próximos passos</span>
 
 - [ ] Adicionar pipeline CI (GitHub Actions, Azure DevOps etc.) para executar `npx cypress run` e publicar os relatórios automaticamente.
 - [ ] Conectar o task `saveViolations` a um painel (Power BI / Looker) para acompanhar evolução dos problemas WCAG ao longo do tempo.
@@ -177,7 +201,7 @@ Para abrir rapidamente um relatório HTML salvo, use `npx open-cli cypress/repor
 
 ---
 
-## Créditos e contato
+## <span style="font-size:1.15em;font-weight:bold">Créditos e contato</span>
 
 Projeto autoral mantido por mim como parte do meu portfólio de QA focado em acessibilidade digital.
 Contribuições, sugestões e bugs são bem-vindos via *Issues* ou *Pull Requests*.
